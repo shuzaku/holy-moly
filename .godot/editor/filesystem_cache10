@@ -1,0 +1,15 @@
+fc8a56933c4b1c8d796fdb8f7a9f9475
+::res://::1756577114
+icon.svg::CompressedTexture2D/CompressedTexture2D::3301349618153028353::1756585598::1756572490::1::::<><><>0<>0<>bbdb0dacc06acaac48c60a3907ed817e<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+::res://assets/::1756603581
+hole.png::CompressedTexture2D::974813257327036154::1756602804::1756602862::1::::<><><>0<>0<>a516aad18bf2bc94e744f5b7522842b5<>res://.godot/imported/hole.png-574f3ced342d3b642e06523304c12dd1.ctex::
+mallet.png::CompressedTexture2D/CompressedTexture2D::7351045244463561523::1756580852::1756580861::1::::<><><>0<>0<>1a63d05bd76cd6b4cafe5c5b9e6d07b0<>res://.godot/imported/mallet.png-98bda163726696fa5f52fd75c91169a6.ctex::
+mole.png::CompressedTexture2D::5827382150481193376::1756603624::1756603731::1::::<><><>0<>0<>e6bdb8dcfea8c900ae7e770537e6fa22<>res://.godot/imported/mole.png-84206034166df5d735a55903ae940dab.ctex::
+::res://scenes/::1756603188
+Main.tscn::PackedScene::812230400063603815::1756603188::0::1::::<><><>0<>0<><>::uid://ddoqrbv5yxf2h::::res://scripts/Main.gd
+::res://scripts/::1756603184
+ClickFX.gd::GDScript/GDScript::3035519240497372516::1756576309::0::1::::ClickFX<>Node2D<><>0<>0<><>::
+Hole.gd::GDScript::4901662949821854412::1756602968::0::1::::Hole<>Area2D<><>0<>0<><>::
+Main.gd::GDScript::7399731787291172201::1756603184::0::1::::<>Node2D<><>0<>0<><>::
+Mallet.gd::GDScript::1291153304161174039::1756592555::0::1::::Mallet<>Node2D<><>0<>0<><>::
+Mole.gd::GDScript::3091128058438413553::1756592708::0::1::::Mole<>Node2D<><>0<>0<><>::
